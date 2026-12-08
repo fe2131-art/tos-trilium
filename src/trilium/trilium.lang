@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Trilium Notes TOS 7 Docker application.
+# File name MUST be: trilium.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes 是一款为 TerraMaster NAS 打造的开源层级笔记应用与个人知识库：在 Web 界面中以树形结构组织笔记，支持富文本、关系与脚本。基于 Trilium Notes 官方 Docker 镜像打包（AGPL-3.0 许可证），内置 SQLite，单个容器即是完整安装。未预创建任何账户或密码：首次使用时在 Web 界面完成设置向导并在那里设置密码；请尽快完成，在设置完成之前仅在可信的局域网中使用。数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。"
+
+[zh-hk]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes 是一款為 TerraMaster NAS 打造的開源階層筆記應用與個人知識庫：在 Web 介面中以樹形結構組織筆記，支援富文本、關係與腳本。基於 Trilium Notes 官方 Docker 映像打包（AGPL-3.0 授權），內置 SQLite，單個容器即是完整安裝。未預先建立任何帳戶或密碼：首次使用時在 Web 介面完成設定精靈並在那裡設定密碼；請盡快完成，在設定完成之前僅在可信的區域網路中使用。資料保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。"
+
+[en-us]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes is an open-source hierarchical note-taking application and personal knowledge base for your TerraMaster NAS: organize notes in a tree in the web interface, with rich text, relations and scripting. Packaged from the official Trilium Notes Docker image (AGPL-3.0 license) with embedded SQLite, so a single container is a complete installation. No account or password is pre-created: on first use, complete the setup wizard in the web interface and set a password there; do so promptly and keep it on a trusted LAN until setup is complete. Data is stored in the TOS data folder; back it up with the rest of your NAS data."
+
+[ko-kr]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes는 TerraMaster NAS를 위한 오픈소스 계층형 노트 앱이자 개인 지식 베이스입니다. 웹 인터페이스에서 노트를 트리 구조로 정리하고 서식 있는 텍스트, 관계, 스크립팅을 사용할 수 있습니다. Trilium Notes 공식 Docker 이미지(AGPL-3.0 라이선스)로 패키징되었으며 SQLite가 내장되어 단일 컨테이너가 완전한 설치입니다. 미리 생성된 계정이나 비밀번호는 없습니다. 처음 사용할 때 웹 인터페이스에서 설정 마법사를 완료하고 비밀번호를 설정하세요. 신속히 완료하고 설정이 끝날 때까지 신뢰할 수 있는 LAN에서만 사용하세요. 데이터는 TOS 데이터 폴더에 저장되며 NAS의 다른 데이터와 함께 백업하세요."
+
+[ja-jp]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes は TerraMaster NAS のためのオープンソースの階層型ノートアプリ／パーソナル知識ベースです。Web インターフェースでノートをツリー構造に整理でき、リッチテキスト、関係、スクリプトを利用できます。Trilium Notes 公式 Docker イメージ（AGPL-3.0 ライセンス）でパッケージ化され、SQLite 内蔵のため単一コンテナで完全なインストールです。アカウントやパスワードは事前に作成されていません。初回使用時は Web インターフェースでセットアップウィザードを完了し、そこでパスワードを設定してください。速やかに完了し、セットアップが終わるまでは信頼できる LAN 内でのみ使用してください。データは TOS データフォルダに保存されます。NAS の他のデータと一緒にバックアップしてください。"
+
+[de-de]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes ist eine Open-Source-App für hierarchische Notizen und eine persönliche Wissensdatenbank für Ihr TerraMaster NAS: Organisieren Sie Notizen in einer Baumstruktur in der Weboberfläche, mit Rich Text, Beziehungen und Scripting. Gepackt aus dem offiziellen Trilium Notes Docker-Image (AGPL-3.0-Lizenz) mit eingebettetem SQLite, sodass ein einzelner Container eine vollständige Installation ist. Es ist kein Konto oder Passwort voreingestellt: Schließen Sie bei der ersten Verwendung den Einrichtungsassistenten in der Weboberfläche ab und legen Sie dort ein Passwort fest; tun Sie dies umgehend und nutzen Sie es bis zum Abschluss der Einrichtung nur in einem vertrauenswürdigen LAN. Die Daten werden im TOS-Datenordner gespeichert; sichern Sie ihn mit den übrigen NAS-Daten."
+
+[fr-fr]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes est une application open source de notes hiérarchiques et une base de connaissances personnelle pour votre NAS TerraMaster : organisez vos notes en arborescence dans l'interface web, avec texte enrichi, relations et scripts. Empaqueté à partir de l'image Docker officielle Trilium Notes (licence AGPL-3.0) avec SQLite intégré, un seul conteneur constitue une installation complète. Aucun compte ni mot de passe n'est pré-créé : lors de la première utilisation, terminez l'assistant de configuration dans l'interface web et définissez-y un mot de passe ; faites-le rapidement et gardez-le sur un réseau local de confiance jusqu'à la fin de la configuration. Les données sont stockées dans le dossier de données TOS ; sauvegardez-le avec le reste des données de votre NAS."
+
+[it-it]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes è un'applicazione open source per note gerarchiche e una base di conoscenza personale per il tuo NAS TerraMaster: organizza le note ad albero nell'interfaccia web, con testo formattato, relazioni e scripting. Pacchettizzato dall'immagine Docker ufficiale di Trilium Notes (licenza AGPL-3.0) con SQLite integrato, un singolo contenitore è un'installazione completa. Nessun account o password è pre-creato: al primo utilizzo, completa la procedura guidata di configurazione nell'interfaccia web e imposta lì una password; fallo prontamente e mantienilo su una LAN affidabile fino al completamento della configurazione. I dati sono archiviati nella cartella dati TOS; eseguine il backup con il resto dei dati del NAS."
+
+[es-es]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes es una aplicación de notas jerárquicas de código abierto y una base de conocimiento personal para tu NAS TerraMaster: organiza las notas en árbol en la interfaz web, con texto enriquecido, relaciones y scripts. Empaquetado desde la imagen Docker oficial de Trilium Notes (licencia AGPL-3.0) con SQLite integrado, un solo contenedor es una instalación completa. No hay ninguna cuenta ni contraseña precreada: en el primer uso, completa el asistente de configuración en la interfaz web y establece allí una contraseña; hazlo pronto y mantenlo en una LAN de confianza hasta completar la configuración. Los datos se guardan en la carpeta de datos de TOS; haz una copia de seguridad junto con el resto de datos de tu NAS."
+
+[hu-hu]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "A Trilium Notes egy nyílt forráskódú hierarchikus jegyzetalkalmazás és személyes tudásbázis a TerraMaster NAS-hoz: rendezze jegyzeteit fastruktúrába a webes felületen, formázott szöveggel, kapcsolatokkal és szkriptekkel. A hivatalos Trilium Notes Docker-képből csomagolva (AGPL-3.0 licenc), beágyazott SQLite-tal, így egyetlen konténer teljes telepítést ad. Nincs előre létrehozott fiók vagy jelszó: első használatkor fejezze be a beállítási varázslót a webes felületen, és ott állítson be jelszót; tegye meg mielőbb, és a beállítás befejezéséig csak megbízható LAN-on használja. Az adatok a TOS adatmappában tárolódnak; készítsen róla biztonsági mentést a NAS többi adatával együtt."
+
+[pl-pl]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes to otwartoźródłowa aplikacja do notatek hierarchicznych i osobista baza wiedzy dla Twojego NAS TerraMaster: organizuj notatki w strukturze drzewa w interfejsie webowym, z tekstem sformatowanym, relacjami i skryptami. Spakowane z oficjalnego obrazu Docker Trilium Notes (licencja AGPL-3.0) z wbudowanym SQLite, więc jeden kontener to kompletna instalacja. Nie ma wstępnie utworzonego konta ani hasła: przy pierwszym użyciu ukończ kreatora konfiguracji w interfejsie webowym i ustaw tam hasło; zrób to szybko i do zakończenia konfiguracji używaj tylko w zaufanej sieci LAN. Dane są przechowywane w folderze danych TOS; twórz jego kopię zapasową wraz z pozostałymi danymi NAS."
+
+[tr-tr]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes, TerraMaster NAS'ınız için açık kaynaklı hiyerarşik bir not uygulaması ve kişisel bilgi tabanıdır: notları web arayüzünde ağaç yapısında düzenleyin; zengin metin, ilişkiler ve komut dosyası kullanın. Resmi Trilium Notes Docker görüntüsünden (AGPL-3.0 lisansı) paketlenmiştir, gömülü SQLite içerir, tek kapsayıcı eksiksiz bir kurulumdur. Önceden oluşturulmuş hesap veya parola yoktur: ilk kullanımda web arayüzündeki kurulum sihirbazını tamamlayın ve orada bir parola belirleyin; bunu hızla yapın ve kurulum tamamlanana kadar güvenilir bir LAN'da tutun. Veriler TOS veri klasöründe saklanır; NAS verilerinizin geri kalanıyla birlikte yedekleyin."
+
+[ru-ru]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes — открытое приложение для иерархических заметок и личная база знаний для вашего NAS TerraMaster: организуйте заметки в виде дерева в веб-интерфейсе, с форматированным текстом, связями и скриптами. Упаковано из официального образа Docker Trilium Notes (лицензия AGPL-3.0) со встроенным SQLite, поэтому один контейнер — это полная установка. Учётная запись и пароль заранее не созданы: при первом использовании завершите мастер настройки в веб-интерфейсе и задайте там пароль; сделайте это незамедлительно и до завершения настройки используйте только в доверенной локальной сети. Данные хранятся в папке данных TOS; создавайте её резервную копию вместе с остальными данными NAS."
+
+[pt-pt]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "O Trilium Notes é uma aplicação de notas hierárquicas de código aberto e uma base de conhecimento pessoal para o seu NAS TerraMaster: organize notas em árvore na interface web, com texto formatado, relações e scripts. Empacotado a partir da imagem Docker oficial do Trilium Notes (licença AGPL-3.0) com SQLite incorporado, um único contentor é uma instalação completa. Não há conta nem palavra-passe pré-criada: na primeira utilização, conclua o assistente de configuração na interface web e defina aí uma palavra-passe; faça-o prontamente e mantenha-o numa LAN de confiança até a configuração estar concluída. Os dados são guardados na pasta de dados TOS; faça cópia de segurança juntamente com o resto dos dados do NAS."
+
+[cs-cz]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes je open-source aplikace pro hierarchické poznámky a osobní znalostní báze pro váš NAS TerraMaster: organizujte poznámky do stromové struktury ve webovém rozhraní, s formátovaným textem, vztahy a skriptováním. Zabaleno z oficiálního Docker obrazu Trilium Notes (licence AGPL-3.0) s vestavěným SQLite, takže jeden kontejner je kompletní instalace. Není předem vytvořen žádný účet ani heslo: při prvním použití dokončete průvodce nastavením ve webovém rozhraní a nastavte tam heslo; učiňte tak neprodleně a do dokončení nastavení používejte pouze v důvěryhodné síti LAN. Data jsou uložena ve složce dat TOS; zálohujte ji spolu s ostatními daty NAS."
+
+[da-dk]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes er en open source-app til hierarkiske noter og en personlig vidensbase til din TerraMaster NAS: organiser noter i en træstruktur i webgrænsefladen, med formateret tekst, relationer og scripting. Pakket fra det officielle Trilium Notes Docker-image (AGPL-3.0-licens) med indbygget SQLite, så en enkelt container er en komplet installation. Der er ingen forudoprettet konto eller adgangskode: ved første brug skal du gennemføre opsætningsguiden i webgrænsefladen og angive en adgangskode der; gør det hurtigt, og hold den på et betroet LAN, indtil opsætningen er færdig. Data gemmes i TOS-data mappen; sikkerhedskopier den sammen med resten af dine NAS-data."
+
+[nl-nl]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes is een open-source app voor hiërarchische notities en een persoonlijke kennisbank voor uw TerraMaster NAS: organiseer notities in een boomstructuur in de webinterface, met opgemaakte tekst, relaties en scripting. Verpakt vanuit de officiële Trilium Notes Docker-image (AGPL-3.0-licentie) met ingebouwde SQLite, zodat één container een complete installatie is. Er is geen account of wachtwoord vooraf aangemaakt: voltooi bij het eerste gebruik de installatiewizard in de webinterface en stel daar een wachtwoord in; doe dit snel en houd het op een vertrouwd LAN totdat de installatie is voltooid. Gegevens worden opgeslagen in de TOS-gegevensmap; maak er een back-up van met de rest van uw NAS-gegevens."
+
+[nb-no]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes er en åpen kildekode-app for hierarkiske notater og en personlig kunnskapsbase for din TerraMaster NAS: organiser notater i en trestruktur i webgrensesnittet, med formatert tekst, relasjoner og skripting. Pakket fra det offisielle Trilium Notes Docker-bildet (AGPL-3.0-lisens) med innebygd SQLite, så én container er en komplett installasjon. Ingen konto eller passord er forhåndsopprettet: ved første bruk, fullfør oppsettveiviseren i webgrensesnittet og angi et passord der; gjør det raskt og hold den på et pålitelig LAN til oppsettet er fullført. Data lagres i TOS-datamappen; sikkerhetskopier den sammen med resten av NAS-dataene dine."
+
+[sv-se]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes är en app med öppen källkod för hierarkiska anteckningar och en personlig kunskapsbas för din TerraMaster NAS: organisera anteckningar i en trädstruktur i webbgränssnittet, med formaterad text, relationer och skript. Paketerad från den officiella Trilium Notes Docker-avbildningen (AGPL-3.0-licens) med inbyggd SQLite, så en enda container är en komplett installation. Inget konto eller lösenord är förskapat: vid första användning, slutför installationsguiden i webbgränssnittet och ange ett lösenord där; gör det snabbt och håll den på ett betrott LAN tills installationen är klar. Data lagras i TOS-datamappen; säkerhetskopiera den tillsammans med resten av dina NAS-data."
+
+[el-gr]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Το Trilium Notes είναι μια εφαρμογή ιεραρχικών σημειώσεων ανοιχτού κώδικα και προσωπική βάση γνώσης για το TerraMaster NAS σας: οργανώστε σημειώσεις σε δενδρική δομή στη διεπαφή ιστού, με μορφοποιημένο κείμενο, σχέσεις και δέσμες ενεργειών. Συσκευασμένο από την επίσημη εικόνα Docker του Trilium Notes (άδεια AGPL-3.0) με ενσωματωμένο SQLite, ένα μόνο κοντέινερ αποτελεί πλήρη εγκατάσταση. Δεν υπάρχει προκατασκευασμένος λογαριασμός ή κωδικός πρόσβασης: κατά την πρώτη χρήση, ολοκληρώστε τον οδηγό εγκατάστασης στη διεπαφή ιστού και ορίστε εκεί έναν κωδικό πρόσβασης· κάντε το άμεσα και κρατήστε το σε αξιόπιστο LAN μέχρι να ολοκληρωθεί η εγκατάσταση. Τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS· δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS σας."
+
+[ro-ro]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes este o aplicație open source pentru note ierarhice și o bază personală de cunoștințe pentru NAS-ul dvs. TerraMaster: organizați notele într-o structură arborescentă în interfața web, cu text formatat, relații și scripturi. Ambalat din imaginea Docker oficială Trilium Notes (licență AGPL-3.0) cu SQLite încorporat, un singur container este o instalare completă. Nu există cont sau parolă precreate: la prima utilizare, finalizați expertul de configurare în interfața web și setați acolo o parolă; faceți-o imediat și păstrați-l într-o rețea LAN de încredere până la finalizarea configurării. Datele sunt stocate în folderul de date TOS; faceți o copie de rezervă împreună cu restul datelor NAS."
+
+[th-th]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes เป็นแอปจดบันทึกแบบลำดับชั้นโอเพนซอร์สและฐานความรู้ส่วนบุคคลสำหรับ TerraMaster NAS ของคุณ: จัดระเบียบบันทึกเป็นโครงสร้างต้นไม้ในอินเทอร์เฟซเว็บ พร้อมข้อความที่มีรูปแบบ ความสัมพันธ์ และสคริปต์ บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ Trilium Notes (สัญญาอนุญาต AGPL-3.0) พร้อม SQLite ในตัว คอนเทนเนอร์เดียวจึงเป็นการติดตั้งที่สมบูรณ์ ไม่มีการสร้างบัญชีหรือรหัสผ่านไว้ล่วงหน้า: เมื่อใช้ครั้งแรก ให้ทำตัวช่วยตั้งค่าในอินเทอร์เฟซเว็บให้เสร็จและตั้งรหัสผ่านที่นั่น ทำโดยเร็วและใช้เฉพาะใน LAN ที่เชื่อถือได้จนกว่าการตั้งค่าจะเสร็จ ข้อมูลจะถูกเก็บในโฟลเดอร์ข้อมูล TOS สำรองข้อมูลพร้อมกับข้อมูล NAS อื่น ๆ ของคุณ"
+
+[vi-vn]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes là ứng dụng ghi chú phân cấp mã nguồn mở và cơ sở kiến thức cá nhân cho NAS TerraMaster của bạn: sắp xếp ghi chú dạng cây trong giao diện web, với văn bản có định dạng, quan hệ và tập lệnh. Được đóng gói từ hình ảnh Docker chính thức của Trilium Notes (giấy phép AGPL-3.0) với SQLite tích hợp, một container duy nhất là một cài đặt hoàn chỉnh. Không có tài khoản hoặc mật khẩu nào được tạo sẵn: khi sử dụng lần đầu, hãy hoàn thành trình hướng dẫn thiết lập trong giao diện web và đặt mật khẩu ở đó; hãy làm ngay và giữ trong mạng LAN đáng tin cậy cho đến khi thiết lập hoàn tất. Dữ liệu được lưu trong thư mục dữ liệu TOS; hãy sao lưu cùng với phần còn lại của dữ liệu NAS."
+
+[id-id]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes adalah aplikasi catatan hierarkis sumber terbuka dan basis pengetahuan pribadi untuk NAS TerraMaster Anda: atur catatan dalam struktur pohon di antarmuka web, dengan teks kaya, relasi, dan skrip. Dikemas dari image Docker resmi Trilium Notes (lisensi AGPL-3.0) dengan SQLite tertanam, satu kontainer adalah instalasi lengkap. Tidak ada akun atau kata sandi yang dibuat sebelumnya: pada penggunaan pertama, selesaikan wizard penyiapan di antarmuka web dan tetapkan kata sandi di sana; lakukan segera dan simpan di LAN tepercaya hingga penyiapan selesai. Data disimpan di folder data TOS; cadangkan bersama data NAS Anda lainnya."
+
+[ar-sa]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes هو تطبيق ملاحظات هرمية مفتوح المصدر وقاعدة معرفة شخصية لجهاز TerraMaster NAS الخاص بك: نظّم الملاحظات في بنية شجرية في واجهة الويب، مع نص منسق وعلاقات ونصوص برمجية. مُعبأ من صورة Docker الرسمية لـ Trilium Notes (ترخيص AGPL-3.0) مع SQLite مدمج، حاوية واحدة هي تثبيت كامل. لا يوجد حساب أو كلمة مرور مُنشأة مسبقًا: عند الاستخدام الأول، أكمل معالج الإعداد في واجهة الويب وعيّن كلمة مرور هناك؛ افعل ذلك فورًا واحتفظ به على شبكة LAN موثوقة حتى يكتمل الإعداد. تُحفظ البيانات في مجلد بيانات TOS؛ انسخه احتياطيًا مع بقية بيانات NAS."
+
+[he-il]
+name = "Trilium Notes"
+auth = "__PUBLISHER__"
+descript = "Trilium Notes היא אפליקציית הערות היררכיות בקוד פתוח ובסיס ידע אישי עבור ה-NAS של TerraMaster: ארגנו הערות במבנה עץ בממשק האינטרנט, עם טקסט מעוצב, קשרים וסקריפטים. ארוז מתמונת ה-Docker הרשמית של Trilium Notes (רישיון AGPL-3.0) עם SQLite מובנה, מיכל יחיד הוא התקנה מלאה. לא נוצרו חשבון או סיסמה מראש: בשימוש ראשון, השלימו את אשף ההגדרה בממשק האינטרנט וקבעו שם סיסמה; עשו זאת מיד והחזיקו ברשת LAN מהימנה עד להשלמת ההגדרה. הנתונים נשמרים בתיקיית הנתונים של TOS; גבו אותה יחד עם שאר נתוני ה-NAS."

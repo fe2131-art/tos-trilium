@@ -1,0 +1,55 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Trilium Notes image, latest versioned release
+    # v0.108.0 (the whole hierarchical note-taking /
+    # personal knowledge base server is one container,
+    # AGPL-3.0).
+    image: triliumnext/trilium:v0.108.0
+    container_name: __APP_ID__
+    hostname: trilium
+    restart: unless-stopped
+    # Upstream's start script supports running as a non-root
+    # user directly ("Without root ... Trilium runs as the
+    # user it was started with"), so the container runs as
+    # the NAS admin user and files in the TOS data folder
+    # stay owned by that user (same choice as komga and
+    # grafana).
+    user: "1000:1000"
+    volumes:
+      # Official layout: /home/node/trilium-data holds the
+      # embedded SQLite document database and its backups.
+      # It is the TOS data folder itself. Back the whole
+      # folder up with the rest of the NAS data.
+      - /Volume1/DockerAppData/__APP_ID__/data:/home/node/trilium-data
+    # Web interface only (port 8080 inside the container).
+    ports:
+      - "18129:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No command: override — the image entrypoint boots the
+    # server as-is. No account or password is packaged and
+    # no fixed secret is embedded: on first use, complete
+    # the setup wizard in the web interface and set a
+    # password there (embedded SQLite, so no external
+    # database is needed). Until setup is complete, anyone
+    # who can reach the port could set it up first, so do
+    # it promptly and keep it on a trusted LAN; the .lang
+    # says so in all 26 languages.
+    healthcheck:
+      # The image ships its own healthcheck script (curl is
+      # installed in the image; the script probes the
+      # listening address the server records in the data
+      # folder). This is the image's own HEALTHCHECK,
+      # restated so TOS shows the same probe.
+      test: ["CMD", "sh", "/usr/src/app/docker_healthcheck.sh"]
+      interval: 60s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18129
+    protocol: http
